@@ -3,7 +3,7 @@
 
 package:
   name: r-jshintr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd5b9577824c89b4673aa94541f78c73960f8b44748b8bcf33d0a5a504434222
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
